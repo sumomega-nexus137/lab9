@@ -1,0 +1,2 @@
+Cloud storage laboratory work
+This file is used to test object storage operations.
